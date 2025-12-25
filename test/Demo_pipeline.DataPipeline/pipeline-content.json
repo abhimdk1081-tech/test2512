@@ -1,0 +1,62 @@
+{
+  "properties": {
+    "activities": [
+      {
+        "type": "RefreshDataflow",
+        "typeProperties": {
+          "dataflowId": "ddf48bcf-1831-a802-4169-fea255dcf4dd",
+          "workspaceId": "00000000-0000-0000-0000-000000000000",
+          "notifyOption": "NoNotification",
+          "dataflowType": "DataflowFabric"
+        },
+        "policy": {
+          "timeout": "0.12:00:00",
+          "retry": 0,
+          "retryIntervalInSeconds": 30,
+          "secureInput": false,
+          "secureOutput": false
+        },
+        "name": "Import data using dataflow",
+        "dependsOn": []
+      },
+      {
+        "type": "MicrosoftTeams",
+        "typeProperties": {
+          "content": "<p>Importing data from dataflow@{pipeline().DataFactory}</p>",
+          "teamId": {
+            "value": "@activity('Import data using dataflow').output",
+            "type": "Expression"
+          },
+          "channelId": {
+            "value": "@activity('Import data using dataflow').output",
+            "type": "Expression"
+          },
+          "operationType": "SendMessageInChannel",
+          "subject": {
+            "value": "@activity('Import data using dataflow').output",
+            "type": "Expression"
+          }
+        },
+        "externalReferences": {
+          "connection": "3256a5ad-889a-43d7-93da-b69a758d6aa1"
+        },
+        "policy": {
+          "timeout": "0.12:00:00",
+          "retry": 0,
+          "retryIntervalInSeconds": 30,
+          "secureInput": false,
+          "secureOutput": false
+        },
+        "name": "MicrosoftTeams1",
+        "dependsOn": [
+          {
+            "activity": "Import data using dataflow",
+            "dependencyConditions": [
+              "Succeeded"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

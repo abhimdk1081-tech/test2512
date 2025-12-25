@@ -1,0 +1,72 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {},
+  "name": "testdaataflow",
+  "queryGroups": [],
+  "documentLocale": "en-US",
+  "gatewayObjectId": "d30dfc00-1e32-4a14-81ca-7556338defd5",
+  "queriesMetadata": {
+    "DefaultDestination": {
+      "queryId": "f17b337a-9662-4aaa-819c-9b28b58e95d9",
+      "queryName": "DefaultDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "DimProduct": {
+      "queryId": "c61f9b45-a61c-470d-93b4-2166584b4694",
+      "queryName": "DimProduct",
+      "loadEnabled": false
+    },
+    "DimProductCategory": {
+      "queryId": "e0375f97-b381-41a9-bdae-50956f7636ed",
+      "queryName": "DimProductCategory",
+      "loadEnabled": false
+    },
+    "DimProductSubcategory": {
+      "queryId": "1b13b625-9ac9-4954-9bdf-9d629257181e",
+      "queryName": "DimProductSubcategory",
+      "loadEnabled": false
+    },
+    "FactInternetSales": {
+      "queryId": "c664bec1-7bd3-4d75-aaeb-02e551e248c3",
+      "queryName": "FactInternetSales",
+      "loadEnabled": false
+    },
+    "DimProduct_DataDestination": {
+      "queryId": "83d28c26-a968-4783-8b9f-c8a9411a4932",
+      "queryName": "DimProduct_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "DimProductCategory_DataDestination": {
+      "queryId": "18e41e3e-b9b9-491f-828f-7a9582e8a1bf",
+      "queryName": "DimProductCategory_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "DimProductSubcategory_DataDestination": {
+      "queryId": "7d5c078c-0fab-4074-9a8d-a6a6880ae2ca",
+      "queryName": "DimProductSubcategory_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "FactInternetSales_DataDestination": {
+      "queryId": "c0e5a32c-43a8-467a-a2c2-031b059f5b3d",
+      "queryName": "FactInternetSales_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "C:\\Users\\testabhi\\Downloads\\Data250225\\Data250225",
+      "kind": "Folder",
+      "connectionId": "{\"ClusterId\":\"d30dfc00-1e32-4a14-81ca-7556338defd5\",\"DatasourceId\":\"8eec3275-9478-41c8-959c-fe6066f7491b\"}"
+    },
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"d30dfc00-1e32-4a14-81ca-7556338defd5\",\"DatasourceId\":\"8a1e6a8e-7647-46d5-b903-3470b0ab5366\"}"
+    }
+  ]
+}
